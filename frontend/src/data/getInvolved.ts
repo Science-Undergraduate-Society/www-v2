@@ -30,11 +30,6 @@ const featuredEventLinks: EventLink[] = [
     url: "https://hackathon.susubc.ca/"
   },
   {
-    label:"Take the Survey",
-    description: "Back2School survey link",
-    url:"https://ubc.ca1.qualtrics.com/jfe/form/SV_4JwuVlyeHp1BMdo"
-  },
-  {
     label:"Mentee Sign Up",
     description: "SUS mentorship",
     url:"https://ubc.ca1.qualtrics.com/jfe/form/SV_51rDLgpIDVTciTY"
